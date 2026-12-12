@@ -1,6 +1,8 @@
 import { mkdir, rm } from 'node:fs/promises'
+import { createHash } from 'node:crypto'
 import { join, basename } from 'node:path'
 import { getTarget, getVersion } from './platform'
+import { ARCHIVE_SHA256 } from './archive-digests'
 
 const REPO = 'microsoft/ripgrep-prebuilt'
 
@@ -41,19 +43,21 @@ export async function downloadRg(destDir: string, targetOverride?: string): Prom
   const isWin = target.includes('windows')
   const ext = isWin ? '.zip' : '.tar.gz'
   const assetName = `ripgrep-${version}-${target}${ext}`
+  const expectedDigest = ARCHIVE_SHA256[assetName]
+  if (!expectedDigest) throw new Error(`[ripgrep] No reviewed SHA-256 for ${assetName}`)
   const binName = isWin ? 'rg.exe' : 'rg'
   const binPath = join(destDir, binName)
-  const token = process.env.GITHUB_TOKEN
 
   // Use direct download URL instead of GitHub API to avoid unreliable API (504s, rate limits).
   // The naming convention is predictable: github.com/{repo}/releases/download/{tag}/{assetName}
   const directUrl = `https://github.com/${REPO}/releases/download/${version}/${assetName}`
 
   const dlHeaders: Record<string, string> = { Accept: 'application/octet-stream' }
-  if (token) dlHeaders.Authorization = `token ${token}`
 
   const dlRes = await fetchWithRetry(directUrl, { headers: dlHeaders })
   const bytes = new Uint8Array(await dlRes.arrayBuffer())
+  const digest = createHash('sha256').update(bytes).digest('hex')
+  if (digest !== expectedDigest) throw new Error(`[ripgrep] SHA-256 mismatch for ${assetName}`)
   const tmpFile = join(destDir, `${assetName}.tmp`)
 
   try {

@@ -1,3 +1,5 @@
+> **AlobarQuest Mac trial:** use [TRIAL.md](TRIAL.md) to build and run this reviewed fork locally. The upstream download links below do not install this fork. Automatic upstream sync is not configured.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/brand/icon-dark.svg">

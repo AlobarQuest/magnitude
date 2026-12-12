@@ -1,0 +1,627 @@
+{
+  "reviewed_base_commit": "6e51686adb68a0a49558eb319a632ada9b15bf44",
+  "scope": "Fixed-version native CLI/browser trial on M4 Mac mini; no automatic sync or updates",
+  "javascript": {
+    "unique_advisories_before": 110,
+    "unique_advisories_after": 32,
+    "by_severity": {
+      "moderate": 20,
+      "critical": 2,
+      "low": 3,
+      "high": 7
+    },
+    "advisories": {
+      "@vitest/mocker": [
+        {
+          "id": 1193684,
+          "url": "https://github.com/advisories/GHSA-82fw-gwwq-j7x9",
+          "title": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+          "severity": "moderate",
+          "vulnerable_versions": ">=2.1.0 <4.1.11",
+          "cwe": [
+            "CWE-22"
+          ],
+          "cvss": {
+            "score": 5.9,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+          }
+        },
+        {
+          "id": 1242767,
+          "url": "https://github.com/advisories/GHSA-qxg6-89mg-rqv8",
+          "title": "Vitest: Code injection via unauthenticated manual mock registration",
+          "severity": "moderate",
+          "vulnerable_versions": ">=2.1.0-beta.7 <4.1.12",
+          "cwe": [
+            "CWE-94",
+            "CWE-116",
+            "CWE-306"
+          ],
+          "cvss": {
+            "score": 4.7,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N"
+          }
+        }
+      ],
+      "css-what": [
+        {
+          "id": 1252497,
+          "url": "https://github.com/advisories/GHSA-4x64-245j-54h4",
+          "title": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+          "severity": "moderate",
+          "vulnerable_versions": ">=3.0.0 <8.1.0",
+          "cwe": [
+            "CWE-116"
+          ],
+          "cvss": {
+            "score": 5.3,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+          }
+        },
+        {
+          "id": 1252498,
+          "url": "https://github.com/advisories/GHSA-2xp8-p559-r942",
+          "title": "css-what: Deeply nested selectors overflow the parser call stack",
+          "severity": "moderate",
+          "vulnerable_versions": ">=2.0.0 <8.1.0",
+          "cwe": [
+            "CWE-674"
+          ],
+          "cvss": {
+            "score": 5.3,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+          }
+        },
+        {
+          "id": 1252499,
+          "url": "https://github.com/advisories/GHSA-9j36-46c5-8qff",
+          "title": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+          "severity": "moderate",
+          "vulnerable_versions": ">=3.0.0 <8.1.0",
+          "cwe": [
+            "CWE-674"
+          ],
+          "cvss": {
+            "score": 5.3,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+          }
+        }
+      ],
+      "glob": [
+        {
+          "id": 1250742,
+          "url": "https://github.com/advisories/GHSA-3g3m-2fjr-6pw4",
+          "title": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+          "severity": "moderate",
+          "vulnerable_versions": ">=9.0.0 <13.0.7",
+          "cwe": [
+            "CWE-400"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          }
+        },
+        {
+          "id": 1250818,
+          "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
+          "title": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
+          "severity": "moderate",
+          "vulnerable_versions": ">=13.0.5 <=14.0.5",
+          "cwe": [
+            "CWE-400",
+            "CWE-405",
+            "CWE-770"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          }
+        },
+        {
+          "id": 1251594,
+          "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+          "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+          "severity": "moderate",
+          "vulnerable_versions": "<=14.0.5",
+          "cwe": [
+            "CWE-20",
+            "CWE-693"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          }
+        }
+      ],
+      "minimatch": [
+        {
+          "id": 1244623,
+          "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+          "title": "minimatch has potential denial of service via globparts amplification",
+          "severity": "moderate",
+          "vulnerable_versions": ">=7.0.0 <11.0.1",
+          "cwe": [
+            "CWE-405"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          }
+        },
+        {
+          "id": 1251034,
+          "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+          "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+          "severity": "moderate",
+          "vulnerable_versions": ">=7.4.0 <=11.0.7",
+          "cwe": [
+            "CWE-116"
+          ],
+          "cvss": {
+            "score": 5.4,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+          }
+        }
+      ],
+      "tinypool": [
+        {
+          "id": 1241260,
+          "url": "https://github.com/advisories/GHSA-5gmw-xhrv-c9v3",
+          "title": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
+          "severity": "critical",
+          "vulnerable_versions": "<=2.1.0",
+          "cwe": [
+            "CWE-1321"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          }
+        },
+        {
+          "id": 1241261,
+          "url": "https://github.com/advisories/GHSA-85c8-ppgw-ccpr",
+          "title": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
+          "severity": "critical",
+          "vulnerable_versions": "<2.1.2",
+          "cwe": [
+            "CWE-94",
+            "CWE-1321"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          }
+        }
+      ],
+      "undici": [
+        {
+          "id": 1239932,
+          "url": "https://github.com/advisories/GHSA-3wwx-pv8p-q78v",
+          "title": "undici vulnerable to Denial of Service via unhandled error in WebSocket permessage-deflate decompression",
+          "severity": "moderate",
+          "vulnerable_versions": ">=8.1.0 <8.10.2",
+          "cwe": [
+            "CWE-248"
+          ],
+          "cvss": {
+            "score": 5.9,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+          }
+        },
+        {
+          "id": 1240035,
+          "url": "https://github.com/advisories/GHSA-pmjh-fq2x-6v4x",
+          "title": "undici vulnerable to Denial of Service via orphaned RetryHandler response body",
+          "severity": "moderate",
+          "vulnerable_versions": ">=8.0.0 <8.10.2",
+          "cwe": [
+            "CWE-772"
+          ],
+          "cvss": {
+            "score": 5.9,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+          }
+        },
+        {
+          "id": 1240037,
+          "url": "https://github.com/advisories/GHSA-r53p-7pc4-xj5r",
+          "title": "undici vulnerable to downstream response splitting via retry interceptor",
+          "severity": "low",
+          "vulnerable_versions": ">=8.0.0 <8.10.2",
+          "cwe": [
+            "CWE-444"
+          ],
+          "cvss": {
+            "score": 3.7,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+          }
+        },
+        {
+          "id": 1240040,
+          "url": "https://github.com/advisories/GHSA-rfgv-xxqx-mfg5",
+          "title": "undici vulnerable to Denial of Service via unrequested WebSocket subprotocol",
+          "severity": "high",
+          "vulnerable_versions": ">=8.0.0 <8.10.2",
+          "cwe": [
+            "CWE-248",
+            "CWE-252"
+          ],
+          "cvss": {
+            "score": 7.5,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+          }
+        },
+        {
+          "id": 1240043,
+          "url": "https://github.com/advisories/GHSA-3xpg-4rpp-hhhm",
+          "title": "undici vulnerable to Denial of Service via unbounded decompression of compressed responses",
+          "severity": "moderate",
+          "vulnerable_versions": ">=8.0.0 <8.10.2",
+          "cwe": [
+            "CWE-770"
+          ],
+          "cvss": {
+            "score": 5.9,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+          }
+        },
+        {
+          "id": 1240045,
+          "url": "https://github.com/advisories/GHSA-2jfj-6hjv-fm6j",
+          "title": "undici vulnerable to cross-user cookie disclosure via Set-Cookie caching in shared caches",
+          "severity": "moderate",
+          "vulnerable_versions": ">=8.0.0 <8.10.2",
+          "cwe": [
+            "CWE-200",
+            "CWE-524"
+          ],
+          "cvss": {
+            "score": 6.5,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N"
+          }
+        },
+        {
+          "id": 1240047,
+          "url": "https://github.com/advisories/GHSA-2gqq-gqf2-x968",
+          "title": "undici vulnerable to response truncation via oversized chunked responses in the dump interceptor",
+          "severity": "low",
+          "vulnerable_versions": ">=8.0.0 <8.10.2",
+          "cwe": [
+            "CWE-20",
+            "CWE-248"
+          ],
+          "cvss": {
+            "score": 3.7,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+          }
+        },
+        {
+          "id": 1240049,
+          "url": "https://github.com/advisories/GHSA-w293-vg96-wgc3",
+          "title": "undici vulnerable to TLS certificate validation bypass via dropped connect options in BalancedPool",
+          "severity": "high",
+          "vulnerable_versions": ">=8.0.0 <8.10.2",
+          "cwe": [
+            "CWE-295"
+          ],
+          "cvss": {
+            "score": 7.4,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+          }
+        },
+        {
+          "id": 1240051,
+          "url": "https://github.com/advisories/GHSA-8436-99hf-9mmv",
+          "title": "undici vulnerable to caching and replay of unsafe HTTP method responses",
+          "severity": "low",
+          "vulnerable_versions": ">=8.0.0 <8.10.2",
+          "cwe": [
+            "CWE-345"
+          ],
+          "cvss": {
+            "score": 3.7,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+          }
+        },
+        {
+          "id": 1240054,
+          "url": "https://github.com/advisories/GHSA-rx4f-c7p8-82vq",
+          "title": "undici vulnerable to Denial of Service via WebSocketStream unclean close",
+          "severity": "moderate",
+          "vulnerable_versions": ">=8.0.0 <8.10.2",
+          "cwe": [
+            "CWE-248",
+            "CWE-754"
+          ],
+          "cvss": {
+            "score": 5.9,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+          }
+        },
+        {
+          "id": 1243077,
+          "url": "https://github.com/advisories/GHSA-4qv8-2p9j-2685",
+          "title": "undici vulnerable to Denial of Service via unbounded memory in the EventSource parser",
+          "severity": "moderate",
+          "vulnerable_versions": ">=8.0.0 <8.12.2",
+          "cwe": [
+            "CWE-770"
+          ],
+          "cvss": {
+            "score": 5.9,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+          }
+        },
+        {
+          "id": 1243080,
+          "url": "https://github.com/advisories/GHSA-f72v-6w45-q472",
+          "title": "undici vulnerable to Subresource Integrity bypass via non-lowercase algorithm tokens",
+          "severity": "moderate",
+          "vulnerable_versions": ">=8.0.0 <8.12.2",
+          "cwe": [
+            "CWE-178"
+          ],
+          "cvss": {
+            "score": 5.9,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N"
+          }
+        },
+        {
+          "id": 1243112,
+          "url": "https://github.com/advisories/GHSA-xjj6-f33q-929c",
+          "title": "undici vulnerable to Denial of Service via unhandled error on excessive content-encodings",
+          "severity": "high",
+          "vulnerable_versions": ">=8.0.0 <8.12.2",
+          "cwe": [
+            "CWE-248",
+            "CWE-459"
+          ],
+          "cvss": {
+            "score": 7.5,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+          }
+        },
+        {
+          "id": 1243472,
+          "url": "https://github.com/advisories/GHSA-4w7w-5xrc-9h26",
+          "title": "undici vulnerable to cache poisoning and cross-user disclosure via cross-origin redirects",
+          "severity": "high",
+          "vulnerable_versions": ">=8.0.0 <8.12.2",
+          "cwe": [
+            "CWE-346",
+            "CWE-524"
+          ],
+          "cvss": {
+            "score": 7.4,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+          }
+        },
+        {
+          "id": 1243474,
+          "url": "https://github.com/advisories/GHSA-2m5v-pch6-74hx",
+          "title": "undici vulnerable to TLS certificate validation bypass via dropped tls options in Agent",
+          "severity": "high",
+          "vulnerable_versions": ">=8.0.0 <8.12.2",
+          "cwe": [
+            "CWE-295"
+          ],
+          "cvss": {
+            "score": 7.4,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+          }
+        },
+        {
+          "id": 1243477,
+          "url": "https://github.com/advisories/GHSA-qrxm-fqhp-jwvm",
+          "title": "undici vulnerable to Denial of Service via TLS 1.2 certificate-changing renegotiation",
+          "severity": "high",
+          "vulnerable_versions": ">=8.0.0 <8.12.2",
+          "cwe": [
+            "CWE-248",
+            "CWE-617"
+          ],
+          "cvss": {
+            "score": 7.5,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+          }
+        },
+        {
+          "id": 1243480,
+          "url": "https://github.com/advisories/GHSA-9fm3-97px-rjf6",
+          "title": "undici WebSocket client vulnerable to Denial of Service via unbounded automatic PONG buffering",
+          "severity": "moderate",
+          "vulnerable_versions": ">=8.0.0 <8.12.2",
+          "cwe": [
+            "CWE-400",
+            "CWE-405",
+            "CWE-770"
+          ],
+          "cvss": {
+            "score": 5.9,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+          }
+        },
+        {
+          "id": 1243483,
+          "url": "https://github.com/advisories/GHSA-55wc-3pg8-jfw6",
+          "title": "undici vulnerable to Denial of Service via unhandled exception in the decompress interceptor",
+          "severity": "moderate",
+          "vulnerable_versions": ">=8.0.0 <8.12.2",
+          "cwe": [
+            "CWE-248"
+          ],
+          "cvss": {
+            "score": 5.9,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+          }
+        }
+      ],
+      "vite": [
+        {
+          "id": 1243858,
+          "url": "https://github.com/advisories/GHSA-8g5g-mxqh-grgj",
+          "title": "Vite: `server.fs.deny` bypassed with queries",
+          "severity": "moderate",
+          "vulnerable_versions": "=6.4.4",
+          "cwe": [
+            "CWE-180",
+            "CWE-284"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          }
+        }
+      ],
+      "vitest": [
+        {
+          "id": 1193683,
+          "url": "https://github.com/advisories/GHSA-82fw-gwwq-j7x9",
+          "title": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+          "severity": "moderate",
+          "vulnerable_versions": ">=2.1.0 <4.1.11",
+          "cwe": [
+            "CWE-22"
+          ],
+          "cvss": {
+            "score": 5.9,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+          }
+        }
+      ],
+      "zod": [
+        {
+          "id": 1243066,
+          "url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+          "title": "Zod can exhaust memory while validating oversized constrained collections",
+          "severity": "high",
+          "vulnerable_versions": "<4.6.6",
+          "cwe": [
+            "CWE-770"
+          ],
+          "cvss": {
+            "score": 7.5,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+          }
+        }
+      ]
+    },
+    "high_critical_reachability_review": {
+      "undici_8.9.0": "Nested under Pi coding-agent development dependency. Core consumers resolve patched 7.30.1. No production import path identified from trial serve/local inference.",
+      "zod_3.25.76": "shadcn code generation and SDK peers associated with Pi. No source import path identified from trial serve/local inference.",
+      "tinypool_1.1.1": "Vitest test runner dependency. No source import path identified from ordinary serve/local inference."
+    }
+  },
+  "rust": {
+    "packages_checked": 530,
+    "findings": [
+      {
+        "name": "chrono",
+        "version": "0.4.45",
+        "vulns": [
+          {
+            "id": "RUSTSEC-2026-0543",
+            "modified": "2026-11-17T10:15:02.344223Z"
+          }
+        ]
+      },
+      {
+        "name": "humantime",
+        "version": "2.4.0",
+        "vulns": [
+          {
+            "id": "RUSTSEC-2026-0542",
+            "modified": "2026-11-17T10:15:02.347148Z"
+          }
+        ]
+      },
+      {
+        "name": "paste",
+        "version": "1.0.15",
+        "vulns": [
+          {
+            "id": "RUSTSEC-2024-0436",
+            "modified": "2026-01-27T22:03:15.694766Z"
+          }
+        ]
+      },
+      {
+        "name": "pin-utils",
+        "version": "0.1.0",
+        "vulns": [
+          {
+            "id": "RUSTSEC-2026-0441",
+            "modified": "2026-11-05T09:00:02.627533Z"
+          }
+        ]
+      },
+      {
+        "name": "pyo3",
+        "version": "0.27.2",
+        "vulns": [
+          {
+            "id": "GHSA-36hh-v3qg-5jq4",
+            "modified": "2026-09-10T03:51:07.658803Z"
+          },
+          {
+            "id": "GHSA-chgr-c6px-7xpp",
+            "modified": "2026-09-10T03:51:08.468075Z"
+          },
+          {
+            "id": "RUSTSEC-2026-0176",
+            "modified": "2026-06-13T06:30:04.398572Z"
+          },
+          {
+            "id": "RUSTSEC-2026-0177",
+            "modified": "2026-06-13T06:30:04.499559Z"
+          }
+        ]
+      }
+    ]
+  },
+  "rust_reachability": "pyo3 is absent from cargo tree --edges normal,build --target aarch64-apple-darwin -p magnitude-service-server. Other four matching packages are maintenance notices, not reported vulnerabilities.",
+  "limits": [
+    "Lockfile matching does not prove exploitability or absence of unknown vulnerabilities.",
+    "Remaining JS advisories include development tooling and optional integrations; these are not all proven unreachable from every feature.",
+    "Trial is not a filesystem sandbox. Do not grant it additional credentials or use agent integrations during the trial."
+  ],
+  "verification": {
+    "acn_tests_passed": 531,
+    "update_tests_passed": 31,
+    "launcher_archive_tests_passed": 7,
+    "typechecks": [
+      "acn",
+      "cli",
+      "inference scripts",
+      "daemon-management",
+      "ripgrep",
+      "trial launcher"
+    ],
+    "native_build": {
+      "profile": "release",
+      "target": "aarch64-apple-darwin",
+      "rustc": "1.96.0",
+      "native_build": "0.1.0+src.0e9a2d60c226400d752e73b5",
+      "sha256": "9010d2d8aa82f5791320b6f15be92789fd81d2aa760465dfe2b75e71c2b46282"
+    },
+    "live_smoke": {
+      "health": 200,
+      "browser": 200,
+      "ui_bundle": 200,
+      "models_api": 200,
+      "backend": "metal",
+      "gpu": "Apple M4",
+      "listener": "127.0.0.1:11101",
+      "shutdown_exit_code": 0
+    },
+    "security_scanner": {
+      "BLOCK": 0,
+      "WARN": 0,
+      "INFO": 1,
+      "info_assessment": "No BWS workload or secrets are configured by this trial; scope judgment is not applicable."
+    },
+    "independent_review": "No blocking findings; toolchain/install documentation corrected."
+  }
+}
