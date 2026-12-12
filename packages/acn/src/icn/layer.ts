@@ -4,7 +4,7 @@ import { ProcessGroupControllerLive } from "@magnitudedev/utils/process-groups/n
 import { FetchHttpClient } from "@effect/platform";
 import { ModelAssessmentsSnapshot } from "@magnitudedev/icn-protocol/schemas";
 import { homedir } from "node:os";
-import { dirname, join, resolve } from "node:path";
+import { dirname, join } from "node:path";
 import { nativeWindowsJobOwnerLayer, nativeWindowsPrivatePipesLayer } from "@magnitudedev/utils/windows-native";
 import { WindowsIcnChildSpawner } from "./windows-child";
 import { Clock, Duration, Effect, Layer, Option, Ref, Schema } from "effect";
@@ -36,7 +36,7 @@ import {
   IcnPreparationReporter,
   IcnUnexpectedExit,
 } from "@magnitudedev/icn";
-import { ACN_VERSION } from "../version";
+import { resolveLocalBinarySource } from "./binary-source";
 import { hostDiscoveryEnvironment, resolveAutomaticLocations } from "./discovery-roots";
 import { localModelsConfiguration } from "../custom-models";
 import { HuggingFaceCredentialDeliveryLive } from "../hugging-face-credential-delivery";
@@ -85,34 +85,6 @@ const acceptanceAssessmentDiagnostics = Layer.scopedDiscard(Effect.gen(function*
     }
   }).pipe(Effect.forkScoped);
 }));
-
-const binarySource = (dataDir: string) => {
-  const explicit = process.env.MAGNITUDE_ICN_PATH?.trim();
-  if (explicit) {
-    return {
-      _tag: "Installation" as const,
-      path: explicit,
-    };
-  }
-  if (ACN_VERSION.includes("+dev.")) {
-    return {
-      _tag: "Installation" as const,
-      path: resolve(
-        import.meta.dir,
-        "../../../../inference/target/development/installation.json"
-      ),
-    };
-  }
-  return {
-    _tag: "Release" as const,
-    version: ACN_VERSION,
-    dataDir,
-    releaseBaseUrl: (
-      process.env.MAGNITUDE_RELEASE_BASE_URL ??
-      "https://github.com/magnitudedev/magnitude/releases/download"
-    ).replace(/\/+$/, ""),
-  };
-};
 
 /**
  * The engine receives its store root once, at spawn. The configured `modelsDirectory` is read
@@ -180,7 +152,7 @@ const makeProcess = (
   makeIcnProcess(
     new IcnLifecycleConfig({
       binary: new IcnBinaryResolutionConfig({
-        source: binarySource(dataDir),
+        source: resolveLocalBinarySource(process.env.MAGNITUDE_ICN_PATH),
         supportedApiVersion: 2,
         expectedNativeBuild: Option.none(),
         expectedTarget: Option.none(),

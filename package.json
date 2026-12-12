@@ -84,8 +84,11 @@
     "remark-wiki-link": "^2.0.1"
   },
   "resolutions": {
-    "effect": "3.21.2",
-    "@effect/platform": "0.96.1"
+    "effect": "3.22.1",
+    "@effect/platform": "0.97.1",
+    "shell-quote": "1.11.0",
+    "cross-spawn": "7.1.1",
+    "toml": "5.0.1"
   },
   "trustedDependencies": [
     "electron",
